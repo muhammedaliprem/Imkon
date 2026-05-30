@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Imkon — Maishiy Texnika Do'koni | Angren</title>
+  <meta name="description" content="Angrendagi ishonchli maishiy texnika do'koni. Muzlatkich, kir yuvish mashinasi, televizor va yana ko'plab mahsulotlar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+
+      <a href="#" class="logo">
+        <img src="imkon-logo.jpg" alt="Imkon Logo" class="logo__img" />
+        <span class="logo__text">imkon</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#hero"       class="nav__link">Bosh sahifa</a>
+        <a href="#products"   class="nav__link">Mahsulotlar</a>
+        <a href="#promos"     class="nav__link">Aksiyalar</a>
+        <a href="#about"      class="nav__link">Biz haqimizda</a>
+        <a href="#contact"    class="nav__link">Kontakt</a>
+      </nav>
+
+      <div class="header__right">
+        <div class="search-wrap">
+          <input type="text" id="searchInput" class="search-input" placeholder="Mahsulot qidirish…" autocomplete="off" />
+          <button class="search-btn" aria-label="Qidirish">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+          <div class="search-results" id="searchResults"></div>
+        </div>
+        <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--tg header__tg">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L8.32 13.617l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.828.942z"/></svg>
+          Telegram
+        </a>
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Angren shahri · Toshkent viloyati
+        </span>
+        <h1 class="hero__title">
+          Imkon bilan uy uchun<br />
+          <em>eng yaxshi texnikani</em><br />
+          tanlang
+        </h1>
+        <p class="hero__sub">
+          Angrendagi ishonchli maishiy texnika do'koni.<br />
+          Muzlatkich, kir yuvish mashinasi, televizor va yana ko'plab mahsulotlar.
+        </p>
+        <div class="hero__actions">
+          <a href="#products" class="btn btn--primary hero__btn">
+            Mahsulotlarni ko'rish
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--tg hero__btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L8.32 13.617l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.828.942z"/></svg>
+            Telegram orqali bog'lanish
+          </a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat"><span class="hero__stat-num">500+</span><span class="hero__stat-label">Mahsulot</span></div>
+          <div class="hero__stat-div"></div>
+          <div class="hero__stat"><span class="hero__stat-num">5+</span><span class="hero__stat-label">Yillik tajriba</span></div>
+          <div class="hero__stat-div"></div>
+          <div class="hero__stat"><span class="hero__stat-num">2000+</span><span class="hero__stat-label">Mamnun mijoz</span></div>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__device-wrap">
+          <div class="hero__device">
+            <svg class="hero__device-icon" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="10" width="100" height="100" rx="16" fill="url(#heroGrad)" opacity="0.15"/>
+              <rect x="20" y="20" width="80" height="80" rx="10" fill="url(#heroGrad)" opacity="0.1"/>
+              <!-- TV icon -->
+              <rect x="25" y="35" width="70" height="42" rx="4" fill="#2563eb" opacity="0.8"/>
+              <rect x="30" y="40" width="60" height="32" rx="2" fill="#0f172a"/>
+              <rect x="35" y="44" width="50" height="24" rx="1" fill="url(#screenGrad)"/>
+              <rect x="50" y="79" width="20" height="4" rx="2" fill="#2563eb" opacity="0.6"/>
+              <rect x="45" y="83" width="30" height="3" rx="1.5" fill="#2563eb" opacity="0.4"/>
+              <defs>
+                <linearGradient id="heroGrad" x1="10" y1="10" x2="110" y2="110">
+                  <stop offset="0%" stop-color="#2563eb"/>
+                  <stop offset="100%" stop-color="#1e40af"/>
+                </linearGradient>
+                <linearGradient id="screenGrad" x1="35" y1="44" x2="85" y2="68">
+                  <stop offset="0%" stop-color="#1e3a8a"/>
+                  <stop offset="100%" stop-color="#1d4ed8"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="hero__float hero__float--1">📺</div>
+          <div class="hero__float hero__float--2">❄️</div>
+          <div class="hero__float hero__float--3">🌀</div>
+          <div class="hero__float hero__float--4">📱</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Pastga aylantiring</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CATEGORIES ═══════════════════════════════ -->
+  <section class="section categories" id="categories">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Kategoriyalar</span>
+        <h2 class="section-title">Barcha toifalar</h2>
+        <p class="section-sub">Kerakli texnikani toping</p>
+      </div>
+      <div class="categories__grid">
+
+        <div class="cat-card" data-cat="muzlatkich">
+          <div class="cat-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="4" width="28" height="40" rx="4" stroke="currentColor" stroke-width="2.5"/>
+              <line x1="10" y1="22" x2="38" y2="22" stroke="currentColor" stroke-width="2.5"/>
+              <line x1="24" y1="14" x2="24" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="24" y1="30" x2="24" y2="38" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="cat-card__name">Muzlatkichlar</h3>
+          <span class="cat-card__count">40+ mahsulot</span>
+        </div>
+
+        <div class="cat-card" data-cat="kirmashinasi">
+          <div class="cat-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="6" width="36" height="36" rx="5" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="24" cy="28" r="9" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="24" cy="28" r="4" stroke="currentColor" stroke-width="2"/>
+              <rect x="10" y="10" width="8" height="4" rx="2" fill="currentColor" opacity=".4"/>
+            </svg>
+          </div>
+          <h3 class="cat-card__name">Kir yuvish mashinalari</h3>
+          <span class="cat-card__count">35+ mahsulot</span>
+        </div>
+
+        <div class="cat-card" data-cat="televizor">
+          <div class="cat-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="8" width="40" height="28" rx="3" stroke="currentColor" stroke-width="2.5"/>
+              <rect x="8" y="12" width="32" height="20" rx="1.5" fill="currentColor" opacity=".12"/>
+              <line x1="18" y1="40" x2="30" y2="40" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="24" y1="36" x2="24" y2="40" stroke="currentColor" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <h3 class="cat-card__name">Televizorlar</h3>
+          <span class="cat-card__count">50+ mahsulot</span>
+        </div>
+
+        <div class="cat-card" data-cat="konditsioner">
+          <div class="cat-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="10" width="40" height="16" rx="4" stroke="currentColor" stroke-width="2.5"/>
+              <line x1="12" y1="32" x2="10" y2="42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="24" y1="32" x2="24" y2="42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="36" y1="32" x2="34" y2="42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="14" cy="18" r="2.5" fill="currentColor" opacity=".5"/>
+            </svg>
+          </div>
+          <h3 class="cat-card__name">Konditsionerlar</h3>
+          <span class="cat-card__count">25+ mahsulot</span>
+        </div>
+
+        <div class="cat-card" data-cat="oshxona">
+          <div class="cat-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="12" width="32" height="24" rx="4" stroke="currentColor" stroke-width="2.5"/>
+              <line x1="8" y1="20" x2="40" y2="20" stroke="currentColor" stroke-width="2"/>
+              <circle cx="16" cy="16" r="2" fill="currentColor" opacity=".5"/>
+              <circle cx="24" cy="16" r="2" fill="currentColor" opacity=".5"/>
+              <rect x="14" y="24" width="20" height="8" rx="2" fill="currentColor" opacity=".12"/>
+            </svg>
+          </div>
+          <h3 class="cat-card__name">Oshxona texnikasi</h3>
+          <span class="cat-card__count">60+ mahsulot</span>
+        </div>
+
+        <div class="cat-card" data-cat="smartfon">
+          <div class="cat-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="13" y="4" width="22" height="40" rx="5" stroke="currentColor" stroke-width="2.5"/>
+              <line x1="20" y1="10" x2="28" y2="10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="24" cy="39" r="2" fill="currentColor" opacity=".5"/>
+              <rect x="17" y="15" width="14" height="18" rx="1.5" fill="currentColor" opacity=".1"/>
+            </svg>
+          </div>
+          <h3 class="cat-card__name">Smartfonlar</h3>
+          <span class="cat-card__count">80+ mahsulot</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FEATURED PRODUCTS ═══════════════════════════════ -->
+  <section class="section products" id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Mahsulotlar</span>
+        <h2 class="section-title">Mashhur mahsulotlar</h2>
+        <p class="section-sub">Mijozlar orasida eng ko'p sotilayotgan texnikalar</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Barchasi</button>
+        <button class="filter-btn" data-filter="muzlatkich">Muzlatkichlar</button>
+        <button class="filter-btn" data-filter="kirmashinasi">Kir mashinasi</button>
+        <button class="filter-btn" data-filter="televizor">Televizor</button>
+        <button class="filter-btn" data-filter="konditsioner">Konditsioner</button>
+        <button class="filter-btn" data-filter="smartfon">Smartfon</button>
+        <button class="filter-btn" data-filter="oshxona">Oshxona</button>
+      </div>
+
+      <div class="products__grid" id="productsGrid">
+
+        <!-- MUZLATKICHLAR -->
+        <div class="prod-card" data-cat="muzlatkich">
+          <div class="prod-card__badge">Yangi</div>
+          <div class="prod-card__img">
+            <img src="frezer_imkon.jpg" alt="Samsung RT47CG6442S9WT" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Muzlatgich</span>
+            <h3 class="prod-card__name">Samsung RT47CG6442S9WT</h3>
+            <p class="prod-card__desc">No Frost · A+ · 20 yil kafolat</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">9 712 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card" data-cat="muzlatkich">
+          <div class="prod-card__badge prod-card__badge--sale">Aksiya</div>
+          <div class="prod-card__img">
+            <img src="frezer-imkon.jpg" alt="Shivaki 430NODD C/D" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Muzlatgich</span>
+            <h3 class="prod-card__name">Shivaki 430NODD C/D</h3>
+            <p class="prod-card__desc">No Frost · 430L · Inverter</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">6 022 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card" data-cat="muzlatkich">
+          <div class="prod-card__badge">Yangi</div>
+          <div class="prod-card__img">
+            <img src="artel-muzlatgich.jpg" alt="Artel 2k HD 395 FWEN" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Muzlatgich</span>
+            <h3 class="prod-card__name">Artel 2k HD 395 FWEN</h3>
+            <p class="prod-card__desc">No Frost · 395L · A+</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">5 309 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- KIR MASHINALAR -->
+        <div class="prod-card" data-cat="kirmashinasi">
+          <div class="prod-card__badge prod-card__badge--sale">−15%</div>
+          <div class="prod-card__img">
+            <img src="avalon-imkon.jpg" alt="Avalon WM-8010 W" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Kir mashinasi</span>
+            <h3 class="prod-card__name">Avalon WM-8010 W</h3>
+            <p class="prod-card__desc">8 kg · Bug' · Steam Assist · A+++</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">5 967 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card" data-cat="kirmashinasi">
+          <div class="prod-card__badge">Top</div>
+          <div class="prod-card__img">
+            <img src="avalon-2.jpg" alt="Avalon WM6040 S Flat" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Kir mashinasi</span>
+            <h3 class="prod-card__name">Avalon WM6040 S Flat</h3>
+            <p class="prod-card__desc">6 kg · Inverter Motor · Bug' · A+++</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">3 927 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card" data-cat="kirmashinasi">
+          <div class="prod-card__badge prod-card__badge--sale">−25%</div>
+          <div class="prod-card__img">
+            <img src="samsung-kir-2.jpg" alt="Samsung WW80AG6S24AWLD" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Kir mashinasi</span>
+            <h3 class="prod-card__name">Samsung WW80AG6S24AWLD</h3>
+            <p class="prod-card__desc">8 kg · Digital Inverter · EcoBubble</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">6 251 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- TELEVIZORLAR -->
+        <div class="prod-card initially-hidden" data-cat="televizor">
+          <div class="prod-card__badge">Mashhur</div>
+          <div class="prod-card__img">
+            <img src="tv-imkon.jpg" alt="Artel 32 UA 3200H" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Televizor</span>
+            <h3 class="prod-card__name">Artel 32 UA 3200H</h3>
+            <p class="prod-card__desc">32" · HD · Smart TV</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">1 555 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card initially-hidden" data-cat="televizor">
+          <div class="prod-card__badge">Mashhur</div>
+          <div class="prod-card__img">
+            <img src="tv-shivaki-2.jpg" alt="Shivaki S32NHCH900" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Televizor</span>
+            <h3 class="prod-card__name">Shivaki S32NHCH900</h3>
+            <p class="prod-card__desc">32" · HD · Smart TV</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">1 625 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card initially-hidden" data-cat="televizor">
+          <div class="prod-card__badge">Yangi</div>
+          <div class="prod-card__img">
+            <img src="tv-avalon-2.jpg" alt="Avalon B50 MQA 800" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Televizor</span>
+            <h3 class="prod-card__name">Avalon B50 MQA 800</h3>
+            <p class="prod-card__desc">50" · 4K · Smart TV</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">4 163 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card initially-hidden" data-cat="televizor">
+          <div class="prod-card__badge prod-card__badge--sale">Aksiya</div>
+          <div class="prod-card__img">
+            <img src="tv-samsung-2.jpg" alt="Samsung UZB UE50AU7500UXCE" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Televizor</span>
+            <h3 class="prod-card__name">Samsung UE50AU7500UXCE</h3>
+            <p class="prod-card__desc">50" · UHD 4K · Smart TV</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">4 575 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- KONDITSIONERLAR -->
+        <div class="prod-card initially-hidden" data-cat="konditsioner">
+          <div class="prod-card__img">
+            <img src="conditional-imkon.jpg" alt="Artel 12 HDM Grand" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Konditsioner</span>
+            <h3 class="prod-card__name">Artel 12 HDM Grand</h3>
+            <p class="prod-card__desc">12000 BTU · Inverter · A+++</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">4 552 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card initially-hidden" data-cat="konditsioner">
+          <div class="prod-card__badge">Yangi</div>
+          <div class="prod-card__img">
+            <img src="kond-avalon-2.jpg" alt="Avalon 09 HR NEW" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Konditsioner</span>
+            <h3 class="prod-card__name">Avalon 09 HR NEW</h3>
+            <p class="prod-card__desc">9000 BTU · Inverter · A+++</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">5 378 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card initially-hidden" data-cat="konditsioner">
+          <div class="prod-card__badge prod-card__badge--sale">Aksiya</div>
+          <div class="prod-card__img">
+            <img src="kond-shivaki-2.jpg" alt="Shivaki BW 09 BE SENDO Inv. New" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Konditsioner</span>
+            <h3 class="prod-card__name">Shivaki BW 09 BE SENDO</h3>
+            <p class="prod-card__desc">9000 BTU · Inverter · A+++</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">4 145 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card initially-hidden" data-cat="konditsioner">
+          <div class="prod-card__badge">Top</div>
+          <div class="prod-card__img">
+            <img src="kond-shivaki-2.jpg" alt="Shivaki Sensei SHVSIJ2AW09BE Inverter" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Konditsioner</span>
+            <h3 class="prod-card__name">Shivaki Sensei SHVSIJ2AW09BE</h3>
+            <p class="prod-card__desc">9000 BTU · Inverter · Sensei</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">3 893 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- SMARTFONLAR -->
+        <div class="prod-card initially-hidden" data-cat="smartfon">
+          <div class="prod-card__badge">Top</div>
+          <div class="prod-card__img">
+            <img src="smarphone-imkon.jpg" alt="Samsung Galaxy A56 5G" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Smartfon</span>
+            <h3 class="prod-card__name">Samsung Galaxy A56 5G</h3>
+            <p class="prod-card__desc">8/128GB · 5G · Kamera</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">5 122 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card initially-hidden" data-cat="smartfon">
+          <div class="prod-card__badge">Yangi</div>
+          <div class="prod-card__img">
+            <img src="phone-honor-2.jpg" alt="Honor X9D 5G 8/256GB" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Smartfon</span>
+            <h3 class="prod-card__name">Honor X9D 5G</h3>
+            <p class="prod-card__desc">8/256GB · 5G · Matrix Camera</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">4 905 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card initially-hidden" data-cat="smartfon">
+          <div class="prod-card__badge prod-card__badge--sale">Aksiya</div>
+          <div class="prod-card__img">
+            <img src="phone-redmi-2.jpg" alt="MI Redmi 15 8/256GB" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Smartfon</span>
+            <h3 class="prod-card__name">MI Redmi 15</h3>
+            <p class="prod-card__desc">8/256GB · Triple kamera</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">2 401 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- OSHXONA -->
+        <div class="prod-card initially-hidden" data-cat="oshxona">
+          <div class="prod-card__badge prod-card__badge--sale">−10%</div>
+          <div class="prod-card__img">
+            <img src="gas-imkon.jpg" alt="Shivaki 6401-G GP" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Oshxona</span>
+            <h3 class="prod-card__name">Shivaki 6401-G GP</h3>
+            <p class="prod-card__desc">Gaz plita · 4 gorRellik · Elektr pech</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">2 645 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card initially-hidden" data-cat="oshxona">
+          <div class="prod-card__badge">Yangi</div>
+          <div class="prod-card__img">
+            <img src="gas-imkon-2.jpg" alt="Artel Simfoniya 02-G" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Oshxona</span>
+            <h3 class="prod-card__name">Artel Simfoniya 02-G</h3>
+            <p class="prod-card__desc">Gaz plita · 4 gorRellik · Qora</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">4 319 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card initially-hidden" data-cat="oshxona">
+          <div class="prod-card__badge prod-card__badge--sale">Aksiya</div>
+          <div class="prod-card__img">
+            <img src="gas-imkon-3.jpg" alt="Artel Apetito 01-G" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Oshxona</span>
+            <h3 class="prod-card__name">Artel Apetito 01-G</h3>
+            <p class="prod-card__desc">Gaz plita · 4 gorRellik · Kumush</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">2 836 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-card initially-hidden" data-cat="oshxona">
+          <div class="prod-card__badge">Top</div>
+          <div class="prod-card__img">
+            <img src="gas-imkon-4.jpg" alt="Vesta AK-Lite OQ G/K" />
+          </div>
+          <div class="prod-card__body">
+            <span class="prod-card__cat">Oshxona</span>
+            <h3 class="prod-card__name">Vesta AK-Lite OQ G/K</h3>
+            <p class="prod-card__desc">Gaz plita · 4 gorRellik · Oq</p>
+            <div class="prod-card__footer">
+              <span class="prod-card__price">1 857 000 so'm</span>
+              <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Narx so'rash</a>
+            </div>
+          </div>
+        </div>
+
+      
+      <div class="show-more-wrap" id="showMoreWrap">
+        <button class="btn--show-more" id="showMoreBtn">Ko'proq ko'rish ↓</button>
+      </div>
+</div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ PROMOTIONS ═══════════════════════════════ -->
+  <section class="section promos" id="promos">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Aksiyalar</span>
+        <h2 class="section-title">Maxsus takliflar</h2>
+        <p class="section-sub">Cheklangan muddatli chegirmalar</p>
+      </div>
+
+      <div class="promos__grid">
+
+        <div class="promo-card promo-card--main">
+          <div class="promo-card__bg"></div>
+          <div class="promo-card__content">
+            <span class="promo-card__tag">🔥 Yozgi aksiya</span>
+            <h3 class="promo-card__title">Konditsionerlarda<br/><strong>−20% chegirma</strong></h3>
+            <p class="promo-card__text">Yoz issig'iga tayyor bo'ling! Barcha konditsioner brendlarda katta chegirma.</p>
+            <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--white">Batafsil ko'rish</a>
+          </div>
+          <div class="promo-card__deco">❄️</div>
+        </div>
+
+        <div class="promo-card promo-card--sm">
+          <div class="promo-card__content">
+            <span class="promo-card__tag">⚡ Bo'lib to'lash</span>
+            <h3 class="promo-card__title">0% foizda<br/><strong>12 oyga</strong></h3>
+            <p class="promo-card__text">Hamma mahsulotlarga muddatli to'lov.</p>
+            <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--primary btn--sm">Batafsil</a>
+          </div>
+        </div>
+
+        <div class="promo-card promo-card--sm promo-card--dark">
+          <div class="promo-card__content">
+            <span class="promo-card__tag">🎁 Sovg'a</span>
+            <h3 class="promo-card__title">5 mln+ xaridga<br/><strong>Bepul yetkazib berish</strong></h3>
+            <p class="promo-card__text">Angren bo'ylab bepul yetkazib berish xizmati.</p>
+            <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--tg btn--sm">Buyurtma</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ═══════════════════════════════ -->
+  <section class="section about" id="about">
+    <div class="container about__inner">
+      <div class="about__visual">
+        <div class="about__img-wrap">
+          <div class="about__img-blob"></div>
+          <div class="about__logo-big">
+            <img src="imkon-logo.jpg" alt="Imkon" class="about__logo-img" />
+          </div>
+        </div>
+        <div class="about__feat-list">
+          <div class="about__feat">
+            <span class="about__feat-icon">✅</span>
+            <span>Rasmiy kafolat</span>
+          </div>
+          <div class="about__feat">
+            <span class="about__feat-icon">🚚</span>
+            <span>Tez yetkazib berish</span>
+          </div>
+          <div class="about__feat">
+            <span class="about__feat-icon">💳</span>
+            <span>Bo'lib to'lash</span>
+          </div>
+          <div class="about__feat">
+            <span class="about__feat-icon">🔧</span>
+            <span>Servis xizmati</span>
+          </div>
+        </div>
+      </div>
+      <div class="about__content">
+        <span class="section-tag">Biz haqimizda</span>
+        <h2 class="section-title about__title">Imkon — sizning ishonchli texnika do'koningiz</h2>
+        <p class="about__text">
+          <strong>Imkon</strong> — Angren shahridagi zamonaviy maishiy texnika do'koni. Biz 2018-yildan buyon
+          mijozlarimizga yuqori sifatli maishiy texnika mahsulotlarini eng qulay narxlarda taklif etib kelmoqdamiz.
+        </p>
+        <p class="about__text">
+          Do'konimizda Samsung, LG, Bosch, Midea, Artel va boshqa yetakchi brendlarning mahsulotlari mavjud.
+          Har bir mahsulot rasmiy kafolat bilan ta'minlangan. Mutaxassislarimiz sizga to'g'ri tanlov qilishda yordam beradi.
+        </p>
+        <p class="about__text">
+          Biz nafaqat mahsulot sotamiz — biz ishonch va sifat kafolatini taqdim etamiz.
+          Mijozlarimizning mamnuniyati bizning asosiy maqsadimiz.
+        </p>
+        <div class="about__numbers">
+          <div class="about__num"><span>5+</span><label>Yillik tajriba</label></div>
+          <div class="about__num"><span>20+</span><label>Brend</label></div>
+          <div class="about__num"><span>2000+</span><label>Mijoz</label></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CONTACT ═══════════════════════════════ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Kontakt</span>
+        <h2 class="section-title">Biz bilan bog'laning</h2>
+        <p class="section-sub">Har qanday savol uchun murojaat qiling</p>
+      </div>
+      <div class="contact__grid">
+
+        <div class="contact-card">
+          <div class="contact-card__icon">📞</div>
+          <h3 class="contact-card__title">Telefon</h3>
+          <a href="tel:+998732400440" class="contact-card__val">+998 73 240 04 40</a>
+        </div>
+
+        <div class="contact-card contact-card--tg">
+          <div class="contact-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="white"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L8.32 13.617l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.828.942z"/></svg>
+          </div>
+          <h3 class="contact-card__title">Telegram</h3>
+          <a href="https://t.me/imkon_angren" target="_blank" class="contact-card__val">@imkon_angren</a>
+          <a href="https://t.me/imkon_angren" target="_blank" class="btn btn--white btn--sm" style="margin-top:1rem;">Telegram ochish</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card__icon">📍</div>
+          <h3 class="contact-card__title">Manzil</h3>
+          <p class="contact-card__val">Angren shahri,<br/>Toshkent viloyati,<br/>O'zbekiston</p>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card__icon">🕐</div>
+          <h3 class="contact-card__title">Ish vaqti</h3>
+          <p class="contact-card__val">Du – Sha: 8:00 – 18:00</p>
+          <p class="contact-card__val">Yak: 10:00 – 20:00</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--light">
+          <img src="imkon-logo.jpg" alt="Imkon" class="logo__img logo__img--sm" />
+          <span class="logo__text">imkon</span>
+        </a>
+        <p class="footer__tagline">Angren shahridagi ishonchli maishiy texnika do'koni. Sifat va ishonch kafolati.</p>
+        <div class="footer__socials">
+          <a href="https://t.me/imkon_angren" target="_blank" class="footer__social footer__social--tg" aria-label="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L8.32 13.617l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.828.942z"/></svg>
+          </a>
+          <a href="tel:+998901234567" class="footer__social" aria-label="Phone">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.07 2.18 2 2 0 012.05 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <h4 class="footer__links-title">Navigatsiya</h4>
+        <a href="#hero"     class="footer__link">Bosh sahifa</a>
+        <a href="#products" class="footer__link">Mahsulotlar</a>
+        <a href="#promos"   class="footer__link">Aksiyalar</a>
+        <a href="#about"    class="footer__link">Biz haqimizda</a>
+        <a href="#contact"  class="footer__link">Kontakt</a>
+      </div>
+
+      <div class="footer__links">
+        <h4 class="footer__links-title">Kategoriyalar</h4>
+        <a href="#categories" class="footer__link">Muzlatkichlar</a>
+        <a href="#categories" class="footer__link">Kir mashinasi</a>
+        <a href="#categories" class="footer__link">Televizorlar</a>
+        <a href="#categories" class="footer__link">Konditsionerlar</a>
+        <a href="#categories" class="footer__link">Smartfonlar</a>
+      </div>
+
+      <div class="footer__links">
+        <h4 class="footer__links-title">Bog'lanish</h4>
+        <a href="tel:+998901234567" class="footer__link">+998 90 123 45 67</a>
+        <a href="https://t.me/imkon_angren" class="footer__link">@imkon_angren</a>
+        <span class="footer__link">Angren, Toshkent viloyati</span>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <span>© 2024 Imkon. Barcha huquqlar himoyalangan.</span>
+        <span>Angren shahri, Toshkent viloyati, O'zbekiston 🇺🇿</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Telegram CTA -->
+  <a href="https://t.me/imkon_angren" target="_blank" class="tg-float" aria-label="Telegram orqali bog'lanish">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L8.32 13.617l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.828.942z"/></svg>
+    <span class="tg-float__label">Bog'lanish</span>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
